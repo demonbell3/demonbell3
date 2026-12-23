@@ -42,7 +42,7 @@ _________
 
 _________
 
-<p align="center">fictkins ( doubles dni ) ୨ৎ : charlie morningstar ( hh ) , valentino ( hh ) , asuka langley soryu ( nge ) , princess azula ( atla )</p>
+<p align="center">fictkins ( doubles dni ) ୨ৎ : charlie morningstar ( hh ) , valentino ( hh ) , asuka langley soryu ( nge ) , princess azula ( atla ) , wanda maximoff ( mcu/marvel )</p>
 
 <p align="center">heavy kins ୨ৎ : octavia goetia ( hb ) , annabel lee ( nvmr ) , misa amane ( dn ) , barbiewire ( hb ) , hadestown persephone , lute ( hh ) , pitaya dragon cookie ( crk ) , white lily cookie ( crk ) , ragatha ( tadc ) , ryland grace ( phm ) , mizi ( alnst ) , marceline ( at ) , verosika mayday ( hb ) , korra ( tlok ) , six ( ln ) , angel dust ( hh ) , pink diamond ( su ) , pearl ( su ) , affogato cookie ( crk ) , rachel amber ( lis )</p>
 
