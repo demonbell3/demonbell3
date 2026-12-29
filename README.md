@@ -7,7 +7,7 @@
 
 <p align="center">eclipso / val / charlotte</p>
 
-<p align="center">bisexual w women pref  ୨ৎ  genderfluid</p>
+<p align="center">sapphic  ୨ৎ  genderfluid</p>
 
 <p align="center">pagan  ୨ৎ  Lady Athena , Lord Dionysus , Lady Lilith , Lady Circe</p>
 
